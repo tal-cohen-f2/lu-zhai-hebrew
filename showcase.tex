@@ -1,0 +1,216 @@
+% ==============================================================================
+% Lu Zhai Hebrew — Type Specimen & Complete Niqqud Test
+% Designer:    Tal Cohen <tal@forum2.org>, <tal.ayal.cohen@gmail.com>
+% Website:     https://tal.forum2.org/
+% Copyright:   Copyright (c) 2026 Tal Cohen.
+% License:     SIL Open Font License, Version 1.1 (https://openfontlicense.org)
+% Attribution: Although not required by the license, the designer kindly requests
+%              crediting "Lu Zhai Hebrew, designed by Tal Cohen" in any work
+%              that uses it.
+% ==============================================================================
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1.45cm]{geometry}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+
+\setmainlanguage{hebrew}
+\setotherlanguage{english}
+
+\newfontfamily\hebrewfont{LuZhaiHebrew-Regular.otf}[
+  Path=./,
+  BoldFont=LuZhaiHebrew-Bold.otf,
+  Script=Hebrew
+]
+\newfontfamily\uifont{Arimo}[
+  Script=Hebrew,
+  Scale=0.78
+]
+\newfontfamily\englishfont{Arimo}[
+  Script=Latin,
+  Scale=0.82
+]
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Macro to print one row of a base letter (e.g. א, or בּ, or שׁ) across all 14 Niqqud columns
+\newcommand{\niqqudrow}[2]{%
+  {\uifont\color{black!60}#1} &
+  #2 &
+  #2ְ &
+  #2ִ &
+  #2ֵ &
+  #2ֶ &
+  #2ַ &
+  #2ָ &
+  #2ֹ &
+  #2ֻ &
+  #2ֱ &
+  #2ֲ &
+  #2ֳ &
+  #2ֽ &
+  #2ֿ \\
+}
+
+\begin{document}
+
+% ==============================================================================
+% PAGE 1: DISPLAY & REGULAR RUNNING TEXT SHOWCASE
+% ==============================================================================
+\begin{center}
+  {\fontsize{38pt}{46pt}\selectfont \textbf{לוּ זָ'אי עִבְרִית}\par}
+  \vspace{0.35em}
+  {\uifont\color{black!55}\textenglish{Lu Zhai Hebrew (Regular \& Bold OTF) — Specimen \& Complete Niqqud Test}\par}
+  \vspace{0.6em}
+  {\fontsize{21pt}{27pt}\selectfont גופן עברי בהשראת קליגרפיית מכחול מתקופת טאנג\par}
+\end{center}
+
+\vspace{0.6em}
+\hrule
+\vspace{0.85em}
+
+{\uifont\color{black!55}עקרונות העיצוב (טקסט רץ ללא ניקוד):}\par
+\vspace{0.4em}
+{\fontsize{13.5pt}{21pt}\selectfont\sloppy\emergencystretch=3em
+גופן \textbf{"לו ז'אי עברית"} נולד ממפגש בין מבנה האות העברית הקלאסית לבין תחביר משיכות המכחול של הכתב הסיני הסדיר מתקופת שושלת טאנג (כ־618–907 לספירה). במקום לאמץ קישוטים מאולצים, כל אות בנויה ממשיכות דיו נקיות: קווים אופקיים העולים קלות ימינה ומסתיימים בכתף־מכחול חדה, אלכסונים מתחדדים כלהבי במבוק, וזנבות סופיות מתעגלים בקלילות טבעית.
+
+\vspace{0.6em}
+עיקרון מנחה נוסף הוא ה\textbf{"ליובאי"} — השארת רווח נשימה צר ומחושב בין קווים סמוכים (כמו בזרועות האל"ף, בטי"ת, במ"ם, בפ"א ובשי"ן), המעניק לאותיות אווריריות ותנועה. הניקוד, הפיסוק והספרות (0, 1, 2, 3, 4, 5, 6, 7, 8, 9) עוצבו באותה יד קליגרפית, עם גיוון עדין בזוויות הנקודות ובקשתיות הקווים — כולל גרש (ג', ז', צ'), גרשיים (נ"ב, רש"י), סוגריים וסימני קריאה ושאלה?!
+\par}
+
+\vspace{0.55em}
+{\uifont\color{black!55}טקסט מנוקד (דוגמה):}\par
+\vspace{0.25em}
+\begin{center}
+{\fontsize{17pt}{27pt}\selectfont
+מִכְחוֹל טָבוּל בִּדְיוֹ עַל נְיָר שֶׁל סוּמִי,\\
+קַו אָרֹךְ מִתְחַדֵּד כַּעֲלֵה בַּמְבּוּק בָּרוּחַ.\\
+בֵּין כָּל מְשִׁיכָה לַחֲבֶרְתָּהּ נִפְתָּח רֶוַח קַל —\\
+נְשִׁימָה שְׁקֵטָה הַמַּעֲנִיקָה לָאוֹת אֶת חַיֶּיהָ.\\[0.5em]
+בְּעֹמֶק הַיַּעַר: שֶׁמֶשׁ, שָׂדֶה, אֱמֶת, חֲלוֹם, אֳנִיָּה, קֻבּוּץ!
+\par}
+\end{center}
+
+\vspace{0.65em}
+{\uifont\color{black!55}השוואת משקלים (רגיל מול מודגש):}\par
+\vspace{0.25em}
+\noindent\begin{tabular}{@{}r@{\hspace{1em}}r@{}}
+{\uifont\color{black!55}\textenglish{Regular:}} & {\color{black}\fontsize{15pt}{22pt}\selectfont עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָן שֶׁהִתְפּוֹצֵץ כִּי חַם (0123456789).} \\[0.3em]
+{\uifont\color{black!55}\textenglish{Bold:}} & {\color{black}\fontsize{15pt}{22pt}\selectfont\textbf{עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָן שֶׁהִתְפּוֹצֵץ כִּי חַם (0123456789).}} \\
+\end{tabular}
+
+\vspace{0.65em}
+{\uifont\color{black!55}סולם גדלים:}\par
+\vspace{0.25em}
+\noindent\begin{tabular}{@{}r@{\hspace{1em}}r@{}}
+{\uifont\color{black!55}\textenglish{10pt:}} & {\color{black}\fontsize{10pt}{15pt}\selectfont עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָן שֶׁהִתְפּוֹצֵץ כִּי חַם.} \\[0.25em]
+{\uifont\color{black!55}\textenglish{13pt:}} & {\color{black}\fontsize{13pt}{19pt}\selectfont עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָן שֶׁהִתְפּוֹצֵץ כִּי חַם.} \\[0.35em]
+{\uifont\color{black!55}\textenglish{18pt:}} & {\color{black}\fontsize{18pt}{25pt}\selectfont עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָן שֶׁהִתְפּוֹצֵץ כִּי חַם.} \\[0.45em]
+{\uifont\color{black!55}\textenglish{26pt:}} & {\color{black}\fontsize{26pt}{34pt}\selectfont עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָן שֶׁהִתְפּוֹצֵץ כִּי חַם.} \\
+\end{tabular}
+
+\vspace{0.75em}
+\hrule
+\vspace{0.4em}
+{\centering\uifont\fontsize{8.5pt}{12pt}\selectfont\color{black!60}%
+עיצוב: טל כהן (\textenglish{Tal Cohen}) · \textenglish{tal@forum2.org} · \textenglish{tal.ayal.cohen@gmail.com} · \textenglish{https://tal.forum2.org/}\\
+\textenglish{Copyright © 2026 Tal Cohen · SIL Open Font License 1.1 (https://openfontlicense.org)}\\
+אף שהרישיון אינו מחייב זאת, המעצב מבקש בנימוס לציין קרדיט: "לו ז'אי עברית, עיצוב: טל כהן" (\textenglish{"Lu Zhai Hebrew, designed by Tal Cohen"}) בכל יצירה המשתמשת בגופן.\par}
+
+% ==============================================================================
+% PAGE 2: COMPLETE NIQQUD TABLE — PART A (ALL 27 LETTERS + SHIN/SIN, NO DAGESH)
+% ==============================================================================
+\clearpage
+\begin{center}
+  {\fontsize{20pt}{26pt}\selectfont טבלת ניקוד מלאה — א׳: כל האותיות (ללא דגש)\par}
+  {\uifont\color{black!55}\textenglish{All 27 Hebrew letters (including final forms, Shin and Sin) across all vowel \& pointing marks}\par}
+\end{center}
+\vspace{0.3em}
+
+{\fontsize{14pt}{19.5pt}\selectfont
+\renewcommand{\arraystretch}{1.10}
+\setlength{\tabcolsep}{4.5pt}
+\begin{longtable}{@{}c*{14}{c}@{}}
+\toprule
+{\uifont אות} & {\uifont רגיל} & {\uifont שווא} & {\uifont חיריק} & {\uifont צירי} & {\uifont סגול} & {\uifont פתח} & {\uifont קמץ} & {\uifont חולם} & {\uifont קובוץ} & {\uifont ח׳ סגול} & {\uifont ח׳ פתח} & {\uifont ח׳ קמץ} & {\uifont מתג} & {\uifont רפה} \\
+\midrule
+\endhead
+\niqqudrow{א}{א}
+\niqqudrow{ב}{ב}
+\niqqudrow{ג}{ג}
+\niqqudrow{ד}{ד}
+\niqqudrow{ה}{ה}
+\niqqudrow{ו}{ו}
+\niqqudrow{ז}{ז}
+\niqqudrow{ח}{ח}
+\niqqudrow{ט}{ט}
+\niqqudrow{י}{י}
+\niqqudrow{כ}{כ}
+\niqqudrow{ך}{ך}
+\niqqudrow{ל}{ל}
+\niqqudrow{מ}{מ}
+\niqqudrow{ם}{ם}
+\niqqudrow{נ}{נ}
+\niqqudrow{ן}{ן}
+\niqqudrow{ס}{ס}
+\niqqudrow{ע}{ע}
+\niqqudrow{פ}{פ}
+\niqqudrow{ף}{ף}
+\niqqudrow{צ}{צ}
+\niqqudrow{ץ}{ץ}
+\niqqudrow{ק}{ק}
+\niqqudrow{ר}{ר}
+\niqqudrow{שׁ}{שׁ}
+\niqqudrow{שׂ}{שׂ}
+\niqqudrow{ת}{ת}
+\bottomrule
+\end{longtable}
+}
+
+% ==============================================================================
+% PAGE 3: COMPLETE NIQQUD TABLE — PART B (WITH DAGESH / MAPIQ / SHURUQ)
+% ==============================================================================
+\clearpage
+\begin{center}
+  {\fontsize{20pt}{26pt}\selectfont טבלת ניקוד מלאה — ב׳: אותיות עם דגש / מפיק / שורוק\par}
+  {\uifont\color{black!55}\textenglish{All Dagesh / Mapiq / Shuruq letters (including Kaf Sofit, Shin, and Sin) across all vowel \& pointing marks}\par}
+\end{center}
+\vspace{0.3em}
+
+{\fontsize{15pt}{23pt}\selectfont
+\renewcommand{\arraystretch}{1.32}
+\setlength{\tabcolsep}{4.5pt}
+\begin{longtable}{@{}c*{14}{c}@{}}
+\toprule
+{\uifont אות} & {\uifont דגש} & {\uifont שווא} & {\uifont חיריק} & {\uifont צירי} & {\uifont סגול} & {\uifont פתח} & {\uifont קמץ} & {\uifont חולם} & {\uifont קובוץ} & {\uifont ח׳ סגול} & {\uifont ח׳ פתח} & {\uifont ח׳ קמץ} & {\uifont מתג} & {\uifont רפה} \\
+\midrule
+\endhead
+\niqqudrow{בּ}{בּ}
+\niqqudrow{גּ}{גּ}
+\niqqudrow{דּ}{דּ}
+\niqqudrow{הּ}{הּ}
+\niqqudrow{וּ}{וּ}
+\niqqudrow{זּ}{זּ}
+\niqqudrow{טּ}{טּ}
+\niqqudrow{יּ}{יּ}
+\niqqudrow{כּ}{כּ}
+\niqqudrow{ךּ}{ךּ}
+\niqqudrow{לּ}{לּ}
+\niqqudrow{מּ}{מּ}
+\niqqudrow{נּ}{נּ}
+\niqqudrow{סּ}{סּ}
+\niqqudrow{פּ}{פּ}
+\niqqudrow{צּ}{צּ}
+\niqqudrow{קּ}{קּ}
+\niqqudrow{שּׁ}{שּׁ}
+\niqqudrow{שּׂ}{שּׂ}
+\niqqudrow{תּ}{תּ}
+\bottomrule
+\end{longtable}
+}
+
+\end{document}

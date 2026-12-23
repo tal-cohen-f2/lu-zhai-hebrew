@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<!--
+  Lu Zhai Hebrew — Web Font Specimen & Complete Niqqud Test
+  Designer:    Tal Cohen <tal@forum2.org>, <tal.ayal.cohen@gmail.com>
+  Website:     https://tal.forum2.org/
+  Copyright:   Copyright (c) 2026 Tal Cohen.
+  License:     SIL Open Font License, Version 1.1 (https://openfontlicense.org)
+  Attribution: Although not required by the license, the designer kindly requests
+               crediting "Lu Zhai Hebrew, designed by Tal Cohen" in any work
+               that uses it.
+-->
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>לו ז'אי עברית — Lu Zhai Hebrew Specimen</title>
+  <style>
+    @font-face {
+      font-family: "Lu Zhai Hebrew";
+      src: url("LuZhaiHebrew-Regular.woff2") format("woff2"),
+           url("LuZhaiHebrew-Regular.otf") format("opentype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Lu Zhai Hebrew";
+      src: url("LuZhaiHebrew-Bold.woff2") format("woff2"),
+           url("LuZhaiHebrew-Bold.otf") format("opentype");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --ink: #111111;
+      --muted: #6e6e6e;
+      --rule: #c8c4bc;
+      --bg: #ffffff;
+      --page-bg: #f6f4ef;
+      --font-lz: "Lu Zhai Hebrew", "Frank Ruhl Libre", "David Libre", Georgia, serif;
+      --font-ui: "Arimo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      background: var(--page-bg);
+      color: var(--ink);
+      font-family: var(--font-lz);
+      font-kerning: normal;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sheet {
+      max-width: 900px;
+      margin: 0 auto 2rem auto;
+      padding: 2.6rem 3rem 2.2rem 3rem;
+      background: var(--bg);
+      box-shadow: 0 2px 14px rgba(0, 0, 0, 0.07);
+      border-radius: 3px;
+    }
+
+    header.hero {
+      text-align: center;
+      margin-bottom: 1.2rem;
+    }
+
+    header.hero h1 {
+      margin: 0;
+      font-size: 38pt;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .en-sub {
+      font-family: var(--font-ui);
+      font-size: 9.5pt;
+      color: var(--muted);
+      direction: ltr;
+      unicode-bidi: isolate;
+      margin: 0.45rem 0 0.7rem 0;
+    }
+
+    .tagline {
+      margin: 0;
+      font-size: 21pt;
+      font-weight: 400;
+      line-height: 1.3;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid var(--rule);
+      margin: 1.2rem 0;
+    }
+
+    .section-label {
+      font-family: var(--font-ui);
+      font-size: 9.5pt;
+      color: var(--muted);
+      margin: 1.25rem 0 0.45rem 0;
+    }
+
+    .prose {
+      font-size: 13.5pt;
+      line-height: 1.62;
+      text-align: justify;
+    }
+
+    .prose p {
+      margin: 0 0 0.75rem 0;
+    }
+
+    .poem {
+      text-align: center;
+      font-size: 17pt;
+      line-height: 1.72;
+      margin: 0.5rem 0 1.2rem 0;
+    }
+
+    .poem .extra {
+      margin-top: 0.65rem;
+    }
+
+    table.scale {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.25rem 0 0.75rem 0;
+    }
+
+    table.scale td {
+      padding: 0.22rem 0;
+      vertical-align: baseline;
+    }
+
+    table.scale td.lbl {
+      font-family: var(--font-ui);
+      font-size: 9pt;
+      color: var(--muted);
+      direction: ltr;
+      text-align: left;
+      white-space: nowrap;
+      width: 1%;
+      padding-left: 1rem;
+    }
+
+    .colophon {
+      margin-top: 1.6rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--rule);
+      text-align: center;
+      font-family: var(--font-ui);
+      font-size: 8.5pt;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+    .colophon a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .table-header {
+      text-align: center;
+      margin-bottom: 0.8rem;
+    }
+
+    .table-header h2 {
+      margin: 0;
+      font-size: 20pt;
+      font-weight: 400;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table.niqqud {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: center;
+      font-size: 15pt;
+      line-height: 1.65;
+    }
+
+    table.niqqud thead th {
+      font-family: var(--font-ui);
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #444;
+      padding: 0.45rem 0.2rem;
+      border-top: 1.5px solid #222;
+      border-bottom: 1px solid #666;
+      white-space: nowrap;
+    }
+
+    table.niqqud tbody td {
+      padding: 0.22rem 0.18rem;
+    }
+
+    table.niqqud tbody td.ref {
+      font-family: var(--font-ui);
+      font-size: 10pt;
+      color: var(--muted);
+    }
+
+    table.niqqud tbody tr:last-child td {
+      border-bottom: 1.5px solid #222;
+      padding-bottom: 0.45rem;
+    }
+
+    table.niqqud tbody tr:nth-child(even) {
+      background: #faf9f6;
+    }
+
+    @media (max-width: 640px) {
+      .sheet { padding: 1.5rem 1.2rem; }
+      header.hero h1 { font-size: 28pt; }
+      .tagline { font-size: 16pt; }
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .sheet {
+        box-shadow: none;
+        margin: 0;
+        padding: 1.2cm;
+        page-break-after: always;
+      }
+      .sheet:last-child { page-break-after: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1: SPECIMEN -->
+  <section class="sheet">
+    <header class="hero">
+      <h1>לוּ זָ'אי עִבְרִית</h1>
+      <p class="en-sub">Lu Zhai Hebrew (Regular &amp; Bold WOFF2) — Web Specimen &amp; Complete Niqqud Test</p>
+      <p class="tagline">גופן עברי בהשראת קליגרפיית מכחול מתקופת טאנג</p>
+    </header>
+
+    <hr />
+
+    <div class="section-label">עקרונות העיצוב (טקסט רץ ללא ניקוד):</div>
+    <div class="prose">
+      <p>גופן <strong>"לו ז'אי עברית"</strong> נולד ממפגש בין מבנה האות העברית הקלאסית לבין תחביר משיכות המכחול של הכתב הסיני הסדיר מתקופת שושלת טאנג (כ־618–907 לספירה). במקום לאמץ קישוטים מאולצים, כל אות בנויה ממשיכות דיו נקיות: קווים אופקיים העולים קלות ימינה ומסתיימים בכתף־מכחול חדה, אלכסונים מתחדדים כלהבי במבוק, וזנבות סופיות מתעגלים בקלילות טבעית.</p>
+      <p>עיקרון מנחה נוסף הוא ה<strong>"ליובאי"</strong> — השארת רווח נשימה צר ומחושב בין קווים סמוכים (כמו בזרועות האל"ף, בטי"ת, במ"ם, בפ"א ובשי"ן), המעניק לאותיות אווריריות ותנועה. הניקוד, הפיסוק והספרות (0, 1, 2, 3, 4, 5, 6, 7, 8, 9) עוצבו באותה יד קליגרפית, עם גיוון עדין בזוויות הנקודות ובקשתיות הקווים — כולל גרש (ג', ז', צ'), גרשיים (נ"ב, רש"י), סוגריים וסימני קריאה ושאלה?!</p>
+    </div>
+
+    <div class="section-label">טקסט מנוקד (דוגמה):</div>
+    <div class="poem">
+      מִכְחוֹל טָבוּל בִּדְיוֹ עַל נְיָר שֶׁל סוּמִי,<br />
+      קַו אָרֹךְ מִתְחַדֵּד כַּעֲלֵה בַּמְבּוּק בָּרוּחַ.<br />
+      בֵּין כָּל מְשִׁיכָה לַחֲבֶרְתָּהּ נִפְתָּח רֶוַח קַל —<br />
+      נְשִׁימָה שְׁקֵטָה הַמַּעֲנִיקָה לָאוֹת אֶת חַיֶּיהָ.
+      <div class="extra">בְּעֹמֶק הַיַּעַר: שֶׁמֶשׁ, שָׂדֶה, אֱמֶת, חֲלוֹם, אֳנִיָּה, קֻבּוּץ!</div>
+    </div>
+
+    <div class="section-label">השוואת משקלים (רגיל מול מודגש):</div>
+    <table class="scale">
+      <tr>
+        <td class="lbl">Regular:</td>
+        <td style="font-size: 15pt; font-weight: 400;">עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָן שֶׁהִתְפּוֹצֵץ כִּי חַם (0123456789).</td>
+      </tr>
+      <tr>
+        <td class="lbl">Bold:</td>
+        <td style="font-size: 15pt; font-weight: 700;">עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָן שֶׁהִתְפּוֹצֵץ כִּי חַם (0123456789).</td>
+      </tr>
+    </table>
+
+    <div class="section-label">סולם גדלים:</div>
+    <table class="scale">
+      <tr><td class="lbl">10pt:</td><td style="font-size: 10pt;">עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָן שֶׁהִתְפּוֹצֵץ כִּי חַם.</td></tr>
+      <tr><td class="lbl">13pt:</td><td style="font-size: 13pt;">עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָן שֶׁהִתְפּוֹצֵץ כִּי חַם.</td></tr>
+      <tr><td class="lbl">18pt:</td><td style="font-size: 18pt;">עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָן שֶׁהִתְפּוֹצֵץ כִּי חַם.</td></tr>
+      <tr><td class="lbl">26pt:</td><td style="font-size: 26pt;">עֲטַלֵּף אָבָק נָס דֶּרֶךְ מַזְגָן שֶׁהִתְפּוֹצֵץ כִּי חַם.</td></tr>
+    </table>
+
+    <footer class="colophon">
+      <div>
+        עיצוב: טל כהן (<span class="ltr">Tal Cohen</span>) ·
+        <a class="ltr" href="mailto:tal@forum2.org">tal@forum2.org</a> ·
+        <a class="ltr" href="mailto:tal.ayal.cohen@gmail.com">tal.ayal.cohen@gmail.com</a> ·
+        <a class="ltr" href="https://tal.forum2.org/">https://tal.forum2.org/</a>
+      </div>
+      <div class="ltr">
+        Copyright &copy; 2026 Tal Cohen · Licensed under
+        <a href="https://openfontlicense.org">SIL Open Font License 1.1</a>
+      </div>
+      <div>
+        אף שהרישיון אינו מחייב זאת, המעצב מבקש בנימוס לציין קרדיט:
+        "לו ז'אי עברית, עיצוב: טל כהן" (<span class="ltr">"Lu Zhai Hebrew, designed by Tal Cohen"</span>)
+        בכל יצירה המשתמשת בגופן.
+      </div>
+    </footer>
+  </section>
+
+  <!-- PAGE 2: NIQQUD TABLE A (NO DAGESH) -->
+  <section class="sheet">
+    <div class="table-header">
+      <h2>טבלת ניקוד מלאה — א׳: כל האותיות (ללא דגש)</h2>
+      <p class="en-sub">All 27 Hebrew letters (including final forms, Shin and Sin) across all vowel &amp; pointing marks</p>
+    </div>
+    <div class="table-wrap">
+      <table class="niqqud" id="tbl-plain"></table>
+    </div>
+  </section>
+
+  <!-- PAGE 3: NIQQUD TABLE B (WITH DAGESH / MAPIQ / SHURUQ) -->
+  <section class="sheet">
+    <div class="table-header">
+      <h2>טבלת ניקוד מלאה — ב׳: אותיות עם דגש / מפיק / שורוק</h2>
+      <p class="en-sub">All Dagesh / Mapiq / Shuruq letters (including Kaf Sofit, Shin, and Sin) across all vowel &amp; pointing marks</p>
+    </div>
+    <div class="table-wrap">
+      <table class="niqqud" id="tbl-dagesh"></table>
+    </div>
+  </section>
+
+  <script>
+    const MARKS = [
+      { label: "שווא",     cp: "\u05B0" },
+      { label: "חיריק",    cp: "\u05B4" },
+      { label: "צירי",     cp: "\u05B5" },
+      { label: "סגול",     cp: "\u05B6" },
+      { label: "פתח",      cp: "\u05B7" },
+      { label: "קמץ",      cp: "\u05B8" },
+      { label: "חולם",     cp: "\u05B9" },
+      { label: "קובוץ",    cp: "\u05BB" },
+      { label: "ח׳ סגול",  cp: "\u05B1" },
+      { label: "ח׳ פתח",   cp: "\u05B2" },
+      { label: "ח׳ קמץ",   cp: "\u05B3" },
+      { label: "מתג",      cp: "\u05BD" },
+      { label: "רפה",      cp: "\u05BF" },
+    ];
+
+    const PLAIN_LETTERS = [
+      "א","ב","ג","ד","ה","ו","ז","ח","ט","י","כ","ך","ל","מ","ם",
+      "נ","ן","ס","ע","פ","ף","צ","ץ","ק","ר","ש\u05C1","ש\u05C2","ת"
+    ];
+
+    const DAGESH_LETTERS = [
+      "ב\u05BC","ג\u05BC","ד\u05BC","ה\u05BC","ו\u05BC","ז\u05BC","ט\u05BC","י\u05BC",
+      "כ\u05BC","ך\u05BC","ל\u05BC","מ\u05BC","נ\u05BC","ס\u05BC","פ\u05BC","צ\u05BC",
+      "ק\u05BC","ש\u05C1\u05BC","ש\u05C2\u05BC","ת\u05BC"
+    ];
+
+    function buildTable(elId, baseColLabel, letters) {
+      const tbl = document.getElementById(elId);
+      const thead = document.createElement("thead");
+      const htr = document.createElement("tr");
+      ["אות", baseColLabel, ...MARKS.map(m => m.label)].forEach(txt => {
+        const th = document.createElement("th");
+        th.textContent = txt;
+        htr.appendChild(th);
+      });
+      thead.appendChild(htr);
+      tbl.appendChild(thead);
+
+      const tbody = document.createElement("tbody");
+      letters.forEach(base => {
+        const tr = document.createElement("tr");
+        const tdRef = document.createElement("td");
+        tdRef.className = "ref";
+        tdRef.textContent = base;
+        tr.appendChild(tdRef);
+
+        const tdBase = document.createElement("td");
+        tdBase.textContent = base;
+        tr.appendChild(tdBase);
+
+        MARKS.forEach(m => {
+          const td = document.createElement("td");
+          td.textContent = base + m.cp;
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      });
+      tbl.appendChild(tbody);
+    }
+
+    buildTable("tbl-plain",  "רגיל", PLAIN_LETTERS);
+    buildTable("tbl-dagesh", "דגש",  DAGESH_LETTERS);
+  </script>
+</body>
+</html>
