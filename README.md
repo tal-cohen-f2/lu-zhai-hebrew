@@ -1,4 +1,4 @@
-# Lu Zhai Hebrew (לוּ זָ'אי עִבְרִית)
+# Lu Zhai Hebrew (לוּ גָ'אי עִבְרִית)
 
 A Hebrew typeface inspired by Tang-era *Kaishu* brush calligraphy and *líubái* (留白) breathing space — combining classic Hebrew letterforms with rising horizontal strokes, crisp *zhé* brush shoulders, bamboo-blade tapers, and calligraphic Niqqud.
 
